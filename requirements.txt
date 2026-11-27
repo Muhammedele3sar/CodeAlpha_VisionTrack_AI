@@ -1,0 +1,16 @@
+# Core Deep Learning & Computer Vision
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+ultralytics>=8.3.0
+opencv-python>=4.10.0
+
+# Numerical, Tabular & Metric Operations
+numpy>=1.26.0
+pandas>=2.2.0
+
+# User Interface & Web Dashboard
+streamlit>=1.38.0
+pillow>=10.4.0
+
+# Testing & Quality Assurance
+pytest>=8.0.0
